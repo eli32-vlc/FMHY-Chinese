@@ -147,7 +147,7 @@
 ***
 
 * 🌐 **[Awesome AI Agents](https://github.com/e2b-dev/awesome-ai-agents)** - 编程/编程AI / [Discord](https://discord.gg/U7KEcGErtQ)
-* 🌐 **[Free LLM API Resources](https://github.com/cheahjs/free-llm-api-resources)** - LLM API资源
+* 🌐 **[Free LLM API Resources](https://github.com/mnfst/awesome-free-llm-apis)** - LLM API资源
 * ↪️ **[编程AI基准](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/ai#wiki_.25B7_coding_benchmarks)**
 * ⭐ **[Gemini CLI](https://google-gemini.github.io/gemini-cli/)** 或 [AIStudio](https://aistudio.google.com/app/apps) - 编程AI / [GitHub](https://github.com/google-gemini/gemini-cli)
 * [GitHub Copilot](https://github.com/features/copilot) - 编程AI

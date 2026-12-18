@@ -254,7 +254,7 @@
 * 🌐 **[漫画 API](https://rentry.co/manga-apis)** - 漫画站点 API
 * 🌐 **[提供者列表](https://docs.consumet.org/list-of-providers)** - 盗版站点 API
 * 🌐 **[⁠NASA API](https://api.nasa.gov/)** - NASA 开放 API
-* 🌐 **[Free AI Stuff](https://github.com/zukixa/cool-ai-stuff)** / [2](https://cas.zukijourney.com/), [Free LLM API 资源](https://github.com/cheahjs/free-llm-api-resources), [FreeAPIProviders](https://rentry.co/freeapiproviders), [OpenRouter](https://openrouter.ai/models?max_price=0) 或 [API Together](https://api.together.xyz/playground) - LLM / AI API 索引
+* 🌐 **[Free AI Stuff](https://github.com/zukixa/cool-ai-stuff)** / [2](https://cas.zukijourney.com/), [Free LLM API 资源](https://github.com/mnfst/awesome-free-llm-apis), [FreeAPIProviders](https://rentry.co/freeapiproviders), [OpenRouter](https://openrouter.ai/models?max_price=0) 或 [API Together](https://api.together.xyz/playground) - LLM / AI API 索引
 * 🌐 **[AI 价格比较](https://countless.dev/)** - AI API 价格比较
 * ⭐ **[hoppscotch](https://hoppscotch.io/)**, [Firecamp](https://firecamp.dev/) 或 [Strapi](https://strapi.io/) - API 构建器
 * ⭐ **[Shizuku](https://shizuku.rikka.app/)** / [工具](https://github.com/legendsayantan/ShizuTools) / [GitHub](https://github.com/RikkaApps/Shizuku), [Shizuku 分支](https://github.com/thedjchi/Shizuku) 或 [Dhizuku](https://github.com/iamr0s/Dhizuku) - 让应用使用系统 API (Android)
